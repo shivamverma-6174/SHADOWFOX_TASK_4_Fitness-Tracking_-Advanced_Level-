@@ -49,6 +49,7 @@ export default function Exercises() {
         </Text>
         <View className="mb-10">
             <ExerciseList data={exercises} />
+          
         </View>
       </View>
     </ScrollView>
